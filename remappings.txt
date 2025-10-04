@@ -1,0 +1,9 @@
+@chainlink/contracts/=lib/chainlink-brownie-contracts/contracts/
+@chainlink/contracts-ccip/=lib/chainlink-local/lib/chainlink-ccip/chains/evm/
+@chainlink/local/src/=lib/chainlink-local/src/
+chainlink-brownie-contracts/=lib/chainlink-brownie-contracts/
+chainlink-ccip/=lib/chainlink-local/lib/chainlink-ccip/
+chainlink-evm/=lib/chainlink-local/lib/chainlink-evm/
+chainlink-local/=lib/chainlink-local/src/
+forge-std/=lib/forge-std/src/
+foundry-devops/=lib/foundry-devops/
